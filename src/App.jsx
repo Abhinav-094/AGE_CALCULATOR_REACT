@@ -12,6 +12,7 @@ function input_value_check(event)
      setenabale(false)
    }
 }
+//FINAL RESULT FUNCTION
   function final_result()
   {
     let dob = new Date(input_value.current.value);
