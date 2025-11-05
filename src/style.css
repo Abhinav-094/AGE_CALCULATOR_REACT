@@ -1,0 +1,16 @@
+#main_div
+{
+    border: 2px solid black;
+    width: 350px;
+    height: 190px;
+    margin: auto;
+    margin-top: 200px;
+    text-align: center;
+    font-size: 20px;
+    padding-top: 30px;
+    background-color: lightgrey;
+}
+#result
+{
+    color: blueviolet;
+}
